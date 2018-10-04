@@ -487,7 +487,6 @@ PRODUCT_PACKAGES += \
     libGPreqcancel \
     libGPreqcancel_svc \
     libbt-hidlclient \
-    libbthost_if \
     libbtnv \
     libcacertclient \
     libcne \
