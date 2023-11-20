@@ -63,7 +63,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/axon7/proprietary/system_ext/etc/permissions/qcrilhook.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qcrilhook.xml \
     vendor/zte/axon7/proprietary/vendor/etc/permissions/qti_libpermissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/qti_libpermissions.xml \
     vendor/zte/axon7/proprietary/vendor/etc/permissions/qti_permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/qti_permissions.xml \
-    vendor/zte/axon7/proprietary/system_ext/etc/permissions/telephonyservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephonyservice.xml \
     vendor/zte/axon7/proprietary/vendor/etc/tfa/mono_qc_rcv.cnt:$(TARGET_COPY_OUT_VENDOR)/etc/tfa/mono_qc_rcv.cnt \
     vendor/zte/axon7/proprietary/vendor/etc/tfa/mono_qc_spk_l.cnt:$(TARGET_COPY_OUT_VENDOR)/etc/tfa/mono_qc_spk_l.cnt \
     vendor/zte/axon7/proprietary/vendor/etc/tfa/mono_qc_spk_r.cnt:$(TARGET_COPY_OUT_VENDOR)/etc/tfa/mono_qc_spk_r.cnt \
@@ -774,7 +773,6 @@ PRODUCT_PACKAGES += \
     ims \
     qcrilmsgtunnel \
     qti-telephony-common \
-    QtiTelephonyServicelibrary \
     com.qti.dpmframework \
     dpmapi \
     qcrilhook \
