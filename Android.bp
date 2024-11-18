@@ -15092,7 +15092,6 @@ cc_prebuilt_binary {
                 "libc++",
                 "libbase",
                 "libdl",
-                "ld-android",
                 "libstdc++_vendor",
                 "libm",
             ],
