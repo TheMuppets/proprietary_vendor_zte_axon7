@@ -9411,7 +9411,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so",
             ],
             shared_libs: [
-                "libhidlbase",
+                "libhidlbase-v32",
                 "libhidltransport",
                 "libhwbinder",
                 "liblog",
@@ -9695,7 +9695,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "libcutils",
-                "libhidlbase-v32",
+                "libhidlbase",
                 "libhidltransport",
                 "liblog",
                 "libhwbinder",
@@ -12277,7 +12277,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.display.color@1.0.so",
             ],
             shared_libs: [
-                "libhidlbase",
+                "libhidlbase-v32",
                 "libhidltransport",
                 "libhwbinder",
                 "liblog",
@@ -12308,7 +12308,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "vendor.display.color@1.0",
-                "libhidlbase",
+                "libhidlbase-v32",
                 "libhidltransport",
                 "libhwbinder",
                 "liblog",
@@ -12340,7 +12340,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "vendor.display.color@1.0",
                 "vendor.display.color@1.1",
-                "libhidlbase",
+                "libhidlbase-v32",
                 "libhidltransport",
                 "libhwbinder",
                 "liblog",
@@ -12370,7 +12370,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.display.postproc@1.0.so",
             ],
             shared_libs: [
-                "libhidlbase",
+                "libhidlbase-v32",
                 "libhidltransport",
                 "libhwbinder",
                 "liblog",
