@@ -223,6 +223,7 @@ PRODUCT_PACKAGES += \
     libsensor_reg \
     libthermalclient \
     libtinyxml2_1 \
+    libxml \
     sensors.ssc \
     libqcbassboost \
     libqcreverb \
@@ -544,7 +545,6 @@ PRODUCT_PACKAGES += \
     libwms \
     libwqe \
     libwvhidl \
-    libxml \
     libxtadapter \
     libwvdrmengine \
     qcrild_librilutils \
