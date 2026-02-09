@@ -8071,7 +8071,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_llvd.so",
             ],
             shared_libs: [
-                "libllvd_smore",
                 "libdl",
                 "libcutils",
                 "liblog",
