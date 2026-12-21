@@ -15482,7 +15482,6 @@ cc_prebuilt_binary {
                 "libqmi_common_so",
                 "libwpa_client",
                 "libdiag",
-                "libwifi-hal-ctrl",
                 "libc++",
                 "libc",
                 "libm",
